@@ -18,4 +18,3 @@ while True:
     break
   else:
     print(f"La opcion {opcion} seleccionada no es valida")
-
